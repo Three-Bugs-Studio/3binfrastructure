@@ -5,6 +5,7 @@ import { aws } from '../src/lib/aws.ts';
 import { courses, path } from '../src/lib/courses.ts';
 import { databases } from '../src/lib/databases.ts';
 import { devops } from '../src/lib/devops.ts';
+import { frontend } from '../src/lib/frontend.ts';
 import { edgePath, size, SKETCH_WIDTH } from '../src/lib/sketch.ts';
 import { computing } from '../src/lib/subjects/computing.ts';
 import { embedded } from '../src/lib/subjects/embedded.ts';
@@ -13,7 +14,15 @@ import { software } from '../src/lib/subjects/software.ts';
 import { vps } from '../src/lib/vps.ts';
 
 const subjects = [...foundations, ...computing, ...software, ...embedded];
-const pages = [architecture, databases, aws, devops, vps, ...subjects.map((s) => s.topics)];
+const pages = [
+	architecture,
+	databases,
+	aws,
+	devops,
+	vps,
+	frontend,
+	...subjects.map((s) => s.topics)
+];
 const topics = pages.flat();
 const sketches = [...topics.map((t) => t.sketch), path];
 const unboxed = ['text', 'boundary', 'dot'];
