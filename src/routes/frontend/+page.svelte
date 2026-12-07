@@ -4,19 +4,19 @@
 </script>
 
 <svelte:head>
-	<title>Frontend Stacks | 3B Infrastructure</title>
+	<title>Frontend | 3B Infrastructure</title>
 	<meta
 		name="description"
-		content="Animated, hand-drawn notes on real frontend stacks, starting with Airbnb: TypeScript, React, Redux, GraphQL, Linaria and more."
+		content="Animated, hand-drawn notes on frontend engineering: Airbnb's stack, and how to design feeds, chat, video, editors and reusable UI components."
 	/>
 </svelte:head>
 
 <Topics
-	title="Frontend Stacks"
-	intro="What real companies build their web front ends with, and the job each tool does. First up is Airbnb. Stacks change, so read this as a snapshot of what has been published, not a live inventory."
+	title="Frontend"
+	intro="First, what Airbnb builds its web front end with. Then design exercises: one sensible way to build apps and components you know, not a description of those companies' real code."
 	topics={frontend}
 	source={{
-		label: "GreatFrontEnd's overview of Airbnb's stack",
+		label: "GreatFrontEnd's stack overview and system design exercises",
 		url: 'https://www.greatfrontend.com'
 	}}
 />
