@@ -14,6 +14,7 @@ It is a read-only static site, so there is no login, no sign-up and no backend.
 - **AWS Scaling:** the Well-Architected Framework, load balancing, Auto Scaling, containers, Lambda, queues, RDS and DynamoDB.
 - **DevOps:** CI/CD, Docker, Kubernetes, Infrastructure as Code, Dev, Test and Production environments, deployment strategies, GitOps, SRE and incident response.
 - **VPS Deploy:** every step after buying a VPS, with commands and a demo of what happens if you skip it.
+- **Frontend:** Airbnb's web stack, then design exercises for apps such as feeds, chat and video, and for reusable UI components.
 - **Subjects:** 16 engineering subjects, from maths, C and C++ to requirements, Arduino, Nuvoton NUC140 and real-time Raspberry Pi.
 - **Courses:** seven steps from a first programming class to distributed systems.
 

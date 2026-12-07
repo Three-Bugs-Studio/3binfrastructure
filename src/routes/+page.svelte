@@ -6,6 +6,7 @@
 	import { courses } from '#lib/courses.js';
 	import { databases } from '#lib/databases.js';
 	import { devops } from '#lib/devops.js';
+	import { frontend } from '#lib/frontend.js';
 	import type { Sketch } from '#lib/sketch.js';
 	import { subjects } from '#lib/subjects/index.js';
 	import { vps } from '#lib/vps.js';
@@ -117,6 +118,14 @@
 			count: `${vps.length} steps`,
 			color: 'var(--yellow)',
 			tilt: '1deg'
+		},
+		{
+			href: resolve('/frontend'),
+			title: 'Frontend',
+			text: 'Airbnb’s web stack, and how to design feeds, chat, video, editors and UI components.',
+			count: `${frontend.length} topics`,
+			color: 'var(--pink)',
+			tilt: '-0.75deg'
 		},
 		{
 			href: resolve('/subjects'),

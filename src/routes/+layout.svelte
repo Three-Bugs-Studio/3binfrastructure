@@ -14,6 +14,7 @@
 		{ href: resolve('/aws'), label: 'AWS Scaling' },
 		{ href: resolve('/devops'), label: 'DevOps' },
 		{ href: resolve('/vps'), label: 'VPS Deploy' },
+		{ href: resolve('/frontend'), label: 'Frontend' },
 		{ href: resolve('/subjects'), label: 'Subjects' },
 		{ href: resolve('/courses'), label: 'Courses' }
 	];
