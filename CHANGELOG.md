@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.0](https://github.com/Three-Bugs-Studio/3binfrastructure/compare/v0.4.0...v0.5.0) (2026-12-07)
+
+
+### Features
+
+* **frontend:** add a Frontend section ([#8](https://github.com/Three-Bugs-Studio/3binfrastructure/issues/8)) ([275dded](https://github.com/Three-Bugs-Studio/3binfrastructure/commit/275dded2c9fbc4b07a5f359048f60008d6b47d95))
+
 ## [0.4.0](https://github.com/Three-Bugs-Studio/3binfrastructure/compare/v0.3.0...v0.4.0) (2026-11-18)
 
 
