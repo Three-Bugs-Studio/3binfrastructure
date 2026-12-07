@@ -1,6 +1,8 @@
+import { frontendApps } from './frontend-apps.ts';
+import { frontendComponents } from './frontend-components.ts';
 import type { Topic } from './sketch';
 
-export const frontend: Topic[] = [
+const airbnb: Topic[] = [
 	{
 		id: 'airbnb-typescript-react',
 		part: 'Inside Airbnb’s frontend stack',
@@ -409,3 +411,5 @@ polyglot.t('nights', { smart_count: 3 }); // "3 nights"`,
 		}
 	}
 ];
+
+export const frontend: Topic[] = [...airbnb, ...frontendApps, ...frontendComponents];
