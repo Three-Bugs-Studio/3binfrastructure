@@ -37,6 +37,7 @@ Everything on the site lives in plain TypeScript data files, so most changes nee
 | An AWS topic                     | [`src/lib/aws.ts`](src/lib/aws.ts)                                                                 |
 | A DevOps topic                   | [`src/lib/devops.ts`](src/lib/devops.ts)                                                           |
 | A VPS deployment step            | [`src/lib/vps.ts`](src/lib/vps.ts)                                                                 |
+| A frontend stack topic           | [`src/lib/frontend.ts`](src/lib/frontend.ts)                                                       |
 | An engineering subject           | [`src/lib/subjects/`](src/lib/subjects/)                                                           |
 | The course list                  | [`src/lib/courses.ts`](src/lib/courses.ts)                                                         |
 | How diagrams or topics are drawn | [`src/lib/Sketch.svelte`](src/lib/Sketch.svelte), [`src/lib/Topics.svelte`](src/lib/Topics.svelte) |
