@@ -396,5 +396,77 @@ export const frontendComponents: Topic[] = [
 				}
 			]
 		}
+	},
+	{
+		id: 'list-virtualization',
+		part: 'Front end techniques',
+		title: 'List virtualisation',
+		summary:
+			'Show a very long list or grid by creating only the items near the screen. The rest exist as data and empty space, so the page stays small however long the list is.',
+		points: [
+			['Window', 'the items in view, plus a few spare ones above and below.'],
+			['Keep the height', 'padding or absolute positions stand in for missing items.'],
+			['Recycle on scroll', 'items leaving the screen are removed as new ones enter.'],
+			['The cost', 'find-in-page cannot see missing items, and varying heights must be measured.']
+		],
+		tip: 'Measure first. A list of a few hundred simple rows rarely needs this.',
+		code: `const first = Math.floor(scrollTop / rowHeight);
+const visible = Math.ceil(viewportHeight / rowHeight) + 1;
+const rows = items.slice(first, first + visible);
+
+// the full height keeps the scrollbar honest
+list.style.height = \`\${items.length * rowHeight}px\`;
+// each row sits where it would be if every row existed
+row.style.transform = \`translateY(\${index * rowHeight}px)\`;`,
+		links: [
+			[
+				'web.dev: virtualise long lists',
+				'https://web.dev/articles/virtualize-long-lists-react-window'
+			],
+			[
+				'CSS content-visibility',
+				'https://developer.mozilla.org/en-US/docs/Web/CSS/content-visibility'
+			]
+		],
+		sketch: {
+			kind: 'Sliding window',
+			alt: 'A viewport holds items 102 to 104. Scrolling changes which items fill it, with one spare item above and below.',
+			h: 290,
+			nodes: [
+				{ id: 'view', label: 'Viewport', x: 240, y: 148, w: 300, h: 176, shape: 'boundary' },
+				{ id: 'above', label: 'spare: item 101', x: 240, y: 28, w: 200, h: 34 },
+				{ id: 'a', label: 'Item 102', x: 240, y: 108, w: 200, h: 34, fill: 'sky' },
+				{ id: 'b', label: 'Item 103', x: 240, y: 154, w: 200, h: 34, fill: 'sky' },
+				{ id: 'c', label: 'Item 104', x: 240, y: 200, w: 200, h: 34, fill: 'sky' },
+				{ id: 'below', label: 'spare: item 105', x: 240, y: 266, w: 200, h: 34 }
+			],
+			edges: [],
+			steps: [
+				{
+					title: 'Only these are real',
+					say: 'Items 102 to 104 are in view, so only they are in the page.',
+					detail:
+						'The other items are still in the data, but no elements exist for them. The browser has far less to lay out and paint, and uses much less memory, which matters most on a cheap phone.',
+					hide: ['above', 'below'],
+					light: ['a', 'b', 'c']
+				},
+				{
+					title: 'Scroll down',
+					say: 'Item 105 comes into view and item 102 is removed.',
+					detail:
+						'The scroll position says which item is now first. The same small number of elements is kept at all times, so the thousandth screen costs no more to show than the first one did.',
+					hide: ['above', 'below'],
+					set: { a: 'Item 103', b: 'Item 104', c: 'Item 105' },
+					light: ['c']
+				},
+				{
+					title: 'Keep a few spare',
+					say: 'Real lists also render a little beyond each edge.',
+					detail:
+						'This overscan covers fast scrolling, so the reader does not see blank gaps while new items are being made. More spare items means fewer gaps but more work, so keep the number small.',
+					light: ['above', 'below']
+				}
+			]
+		}
 	}
 ];
