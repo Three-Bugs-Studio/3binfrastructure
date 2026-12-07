@@ -121,8 +121,8 @@
 		},
 		{
 			href: resolve('/frontend'),
-			title: 'Frontend Stacks',
-			text: 'Inside Airbnb’s web stack: TypeScript, React, Redux, GraphQL, Linaria and more.',
+			title: 'Frontend',
+			text: 'Airbnb’s web stack, and how to design feeds, chat, video, editors and UI components.',
 			count: `${frontend.length} topics`,
 			color: 'var(--pink)',
 			tilt: '-0.75deg'
